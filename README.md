@@ -68,3 +68,7 @@ Bu depo açık kaynaklı, kolektif bir araştırma inisiyatifidir. İlgili alanl
 ## 📄 Lisans (License)
 
 Bu proje MIT Lisansı ile lisanslanmıştır. Daha fazla bilgi için `LICENSE` dosyasına bakabilirsiniz.
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
